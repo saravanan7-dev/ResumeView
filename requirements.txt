@@ -1,0 +1,8 @@
+streamlit
+PyPDF2
+python-dotenv
+google-generativeai
+SpeechRecognition
+pyaudio
+asyncio
+edge_tts
